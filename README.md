@@ -95,6 +95,20 @@ Navigate to your Supabase Dashboard, go to Authentication, select Users, and cli
 npm run dev
 ```
 
+## Screenshots
+
+### Customer Booking Form
+![Booking Form](./screenshots/booking-form.png)
+
+### Confirmation Screen
+![Success Screen](./screenshots/success-screen.png)
+
+### Admin Dashboard
+![Admin Dashboard](./screenshots/admin-dashboard.png)
+
+### Admin Request Details & Status Update
+![Admin Modal](./screenshots/admin-modal.png)
+
 ## Security Notes
 - Row Level Security (RLS): Customers can only insert new bookings. They cannot read, update, or delete any data.
 - Admin Access: Only authenticated users can read and update bookings.
