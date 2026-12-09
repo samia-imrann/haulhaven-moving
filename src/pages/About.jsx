@@ -94,7 +94,7 @@ export default function About() {
             <div className="relative z-10">
               <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Ready to start your next chapter?</h2>
               <p className="text-blue-100 text-lg mb-8 max-w-2xl mx-auto">Let our family help yours move safely and stress-free.</p>
-              <Link to="/contact" className="inline-flex items-center gap-2 bg-[#F4B942] hover:bg-yellow-500 text-[#102A43] font-bold px-8 py-4 rounded-md transition-colors text-lg">
+              <Link to="/booking" className="inline-flex items-center gap-2 bg-[#F4B942] hover:bg-yellow-500 text-[#102A43] font-bold px-8 py-4 rounded-md transition-colors text-lg">
                 Get a Free Quote <ArrowRight size={20} />
               </Link>
             </div>

@@ -20,7 +20,7 @@ export default function Navbar() {
           <img src="/logo.png" alt="HaulHaven Moving" className="h-20 w-auto drop-shadow-[0_0_10px_rgba(0,0,0,0.1)]" />
         </Link>
 
-        {/* CHANGED: text-[#102A43] to text-white here */}
+        {/* Desktop Navigation */}
         <nav className="hidden md:flex flex-1 justify-end gap-10 items-center font-semibold text-[#102A43]">
           {links.map((link) => (
             <NavLink
@@ -33,17 +33,20 @@ export default function Navbar() {
               {link.name}
             </NavLink>
           ))}
-          <NavLink to="/contact" className={({ isActive }) => `px-6 py-2.5 rounded-md font-bold transition-colors ${isActive ? 'bg-white text-[#102A43]' : 'bg-[#F4B942] text-[#102A43] hover:bg-yellow-500'}`}>
-            Contact
+
+          {/* CHANGED: Now points to /booking and says Get a Quote */}
+          <NavLink to="/booking" className={({ isActive }) => `px-6 py-2.5 rounded-md font-bold transition-colors ${isActive ? 'bg-white text-[#102A43]' : 'bg-[#F4B942] text-[#102A43] hover:bg-yellow-500'}`}>
+            Get a Quote
           </NavLink>
         </nav>
 
-        {/* CHANGED: text-[#102A43] to text-white here */}
+        {/* Mobile Menu Toggle */}
         <button className="md:hidden text-white" onClick={() => setIsOpen(!isOpen)}>
           {isOpen ? <X size={28} /> : <Menu size={28} />}
         </button>
       </div>
 
+      {/* Mobile Navigation Dropdown */}
       {isOpen && (
         <div className="md:hidden bg-[#102A43]/95 backdrop-blur-xl p-4 flex flex-col gap-4 rounded-b-2xl border-t border-white/20 text-white">
           {links.map((link) => (
@@ -51,8 +54,10 @@ export default function Navbar() {
               {link.name}
             </NavLink>
           ))}
-          <NavLink to="/contact" onClick={() => setIsOpen(false)} className="bg-[#F4B942] text-[#102A43] px-5 py-3 rounded-md font-bold text-center">
-            Contact Us
+
+          {/* CHANGED: Now points to /booking and says Get a Quote */}
+          <NavLink to="/booking" onClick={() => setIsOpen(false)} className="bg-[#F4B942] text-[#102A43] px-5 py-3 rounded-md font-bold text-center">
+            Get a Quote
           </NavLink>
         </div>
       )}

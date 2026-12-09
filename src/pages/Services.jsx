@@ -29,7 +29,7 @@ export default function Services() {
               <p className="text-blue-100 text-lg mb-8 max-w-2xl mx-auto">
                 Give us a call or request a quote online. Our moving experts will help you figure out the perfect plan for your move.
               </p>
-              <Link to="/contact" className="inline-flex items-center gap-2 bg-[#F4B942] hover:bg-yellow-500 text-[#102A43] font-bold px-8 py-4 rounded-md transition-colors text-lg">
+              <Link to="/booking" className="inline-flex items-center gap-2 bg-[#F4B942] hover:bg-yellow-500 text-[#102A43] font-bold px-8 py-4 rounded-md transition-colors text-lg">
                 Get a Free Quote <ArrowRight size={20} />
               </Link>
             </div>

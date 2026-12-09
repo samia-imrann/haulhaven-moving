@@ -48,7 +48,7 @@ export default function Areas() {
 
           <div className="mt-16 text-center">
             <p className="text-[#526579] text-lg mb-4">Don't see your city? We offer long-distance moves nationwide.</p>
-            <Link to="/contact" className="text-[#102A43] font-bold underline underline-offset-4 hover:text-[#F4B942] transition-colors">
+            <Link to="/bookingt" className="text-[#102A43] font-bold underline underline-offset-4 hover:text-[#F4B942] transition-colors">
               Contact us to confirm your location
             </Link>
           </div>
@@ -70,7 +70,7 @@ export default function Areas() {
               <p className="text-blue-100 text-lg mb-8 max-w-2xl mx-auto">
                 Let our team handle the heavy lifting. Get a custom quote tailored to your exact route.
               </p>
-              <Link to="/contact" className="inline-flex items-center gap-2 bg-[#F4B942] hover:bg-yellow-500 text-[#102A43] font-bold px-8 py-4 rounded-md transition-colors text-lg">
+              <Link to="/booking" className="inline-flex items-center gap-2 bg-[#F4B942] hover:bg-yellow-500 text-[#102A43] font-bold px-8 py-4 rounded-md transition-colors text-lg">
                 Get a Free Quote <ArrowRight size={20} />
               </Link>
             </div>

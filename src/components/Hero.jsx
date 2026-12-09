@@ -26,7 +26,7 @@ export default function Hero() {
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4">
-          <Link to="/contact" className="bg-[#F4B942] hover:bg-yellow-500 text-[#102A43] px-8 py-4 rounded-md font-bold text-lg flex items-center justify-center gap-2 transition-colors">
+          <Link to="/booking" className="bg-[#F4B942] hover:bg-yellow-500 text-[#102A43] px-8 py-4 rounded-md font-bold text-lg flex items-center justify-center gap-2 transition-colors">
             Get a Free Quote <ArrowRight size={20} />
           </Link>
           <a href="tel:+15551234567" className="bg-white hover:bg-slate-100 text-[#102A43] px-8 py-4 rounded-md font-bold text-lg text-center transition-colors">
